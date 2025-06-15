@@ -4,7 +4,7 @@ import { Github, Linkedin, Mail } from 'lucide-react';
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-gray-900 to-blue-900 text-white py-12">
+    <footer className="bg-gradient-to-r from-gray-900 to-blue-900 dark:from-gray-950 dark:to-blue-950 text-white py-12">
       <div className="container mx-auto px-6">
         <div className="text-center">
           <div className="mb-8">
@@ -13,7 +13,7 @@ const Footer = () => {
                 Данил Баширов
               </span>
             </h3>
-            <p className="text-gray-300 max-w-md mx-auto">
+            <p className="text-gray-300 dark:text-gray-400 max-w-md mx-auto">
               Фуллстек разработчик, создающий современные веб-решения
             </p>
           </div>
@@ -39,8 +39,8 @@ const Footer = () => {
             </a>
           </div>
 
-          <div className="border-t border-gray-700 pt-8">
-            <p className="text-gray-400">
+          <div className="border-t border-gray-700 dark:border-gray-800 pt-8">
+            <p className="text-gray-400 dark:text-gray-500">
               © 2024 Данил Баширов. Все права защищены.
             </p>
           </div>
