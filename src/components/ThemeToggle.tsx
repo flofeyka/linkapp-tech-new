@@ -45,9 +45,9 @@ const ThemeToggle = () => {
   }, [theme]);
 
   const getIcon = () => {
-    if (theme === 'dark') return <Moon size={18} />;
-    if (theme === 'light') return <Sun size={18} />;
-    return <Sun size={18} />; // system default icon
+    if (theme === 'dark') return <Moon size={18} className="text-gray-700 dark:text-gray-300" />;
+    if (theme === 'light') return <Sun size={18} className="text-gray-700 dark:text-gray-300" />;
+    return <Sun size={18} className="text-gray-700 dark:text-gray-300" />; // system default icon
   };
 
   return (
@@ -55,7 +55,7 @@ const ThemeToggle = () => {
       variant="ghost"
       size="icon"
       onClick={toggleTheme}
-      className="w-9 h-9 hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+      className="w-9 h-9 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors border border-gray-200 dark:border-gray-700"
       title={`Текущая тема: ${theme === 'system' ? 'системная' : theme === 'light' ? 'светлая' : 'тёмная'}`}
     >
       {getIcon()}

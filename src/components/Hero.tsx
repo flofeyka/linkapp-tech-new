@@ -1,3 +1,4 @@
+
 import React from 'react';
 import GradientButton from '@/components/ui/gradient-button';
 
@@ -28,7 +29,7 @@ const Hero = () => {
           </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <GradientButton
             variant="primary"
             size="lg"
@@ -43,18 +44,6 @@ const Hero = () => {
           >
             Связаться со мной
           </GradientButton>
-        </div>
-
-        {/* Tech stack preview */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-          {['React', 'Next.js', 'Node.js', 'TypeScript'].map((tech, index) => (
-            <div
-              key={tech}
-              className="p-4 rounded-xl bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-gray-200/50 dark:border-gray-700/50 hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
-            >
-              <p className="font-semibold text-gray-800 dark:text-gray-200">{tech}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

@@ -20,7 +20,7 @@ const GradientButton = ({
   const variants = {
     primary: 'bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 hover:from-blue-700 hover:via-purple-700 hover:to-blue-700 text-white shadow-lg hover:shadow-xl',
     secondary: 'bg-gradient-to-r from-gray-600 via-gray-700 to-gray-600 hover:from-gray-700 hover:via-gray-800 hover:to-gray-700 text-white shadow-lg hover:shadow-xl',
-    outline: 'border-2 border-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-border text-transparent bg-clip-text hover:bg-white hover:text-gray-900 transition-all duration-300'
+    outline: 'border-2 border-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-border text-transparent bg-clip-text hover:bg-white dark:hover:bg-gray-900 hover:text-gray-900 dark:hover:text-white transition-all duration-300'
   };
 
   const sizes = {
